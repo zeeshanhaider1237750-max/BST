@@ -1,0 +1,48 @@
+.chp1 {
+  display: grid;
+  grid-template-rows: 90% 1fr;
+}
+.p1up {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 10px;
+}
+.p1left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.player1 {
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+}
+.p1board {
+  background-color: blue;
+}
+.p1carrier {
+  height: 1 * 35px;
+  width: 5 * 35px;
+  color: darkgray;
+}
+.p1battleship {
+  height: 1 * 35px;
+  width: 4 * 35px;
+  color: darkgray;
+}
+.p1destroyer {
+  height: 1 * 35px;
+  width: 3 * 35px;
+  color: darkgray;
+}
+.p1frigate {
+  height: 1 * 35px;
+  width: 2 * 35px;
+  color: darkgray;
+}
+.p1submarine {
+  height: 1 * 35px;
+  width: 1 * 35px;
+  color: darkgray;
+}
